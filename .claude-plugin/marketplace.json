@@ -1,0 +1,13 @@
+{
+  "name": "relay-skills",
+  "owner": {
+    "name": "Daniel Pivonka"
+  },
+  "plugins": [
+    {
+      "name": "relay",
+      "source": "./plugins/relay",
+      "description": "Plan/execute handoff skills for unsupervised implementation work."
+    }
+  ]
+}

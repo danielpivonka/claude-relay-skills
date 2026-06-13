@@ -1,0 +1,9 @@
+{
+  "name": "relay",
+  "description": "Plan/execute handoff skills for unsupervised implementation work: plan a task for a clean-context agent, then execute it sequentially or via multi-agent workflows.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Daniel Pivonka"
+  },
+  "repository": "https://github.com/danielpivonka/claude-relay-skills"
+}
